@@ -1,0 +1,6 @@
+services:
+  kafka:
+    # The official image starts a single Kafka broker in KRaft mode by default.
+    image: apache/kafka:4.0.0
+    ports:
+      - "127.0.0.1:9092:9092"
